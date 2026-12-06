@@ -1,129 +1,134 @@
 <div align="center">
 
-# Sajith
+<img src="./assets/hero.svg" width="100%" alt="Sajith, Senior Engineer. Systems, infra, AI/ML, frontend." />
 
-### Senior Engineer
+<img src="https://komarev.com/ghpvc/?username=Sajith15&style=for-the-badge&color=818cf8&label=visitors" alt="Visitors" />
 
-**Distributed systems · Full-Stack · Cloud infrastructure · AI/ML platforms**
+<br/>
 
-I build systems where scale, reliability, latency and cost all have to hold at the same time.
+**I build backends that stay up, infra that stays cheap, and AI you can actually measure.**<br/>
+<sub>Full-stack · distributed systems · cloud · AI/ML · data · security. If it runs in prod, I've built it, scaled it, or debugged it.</sub>
+
+<img src="./assets/ticker.svg" width="100%" alt="Languages, frameworks, databases, AI and cloud tools I use." />
 
 </div>
 
----
+### `❯ tree ~/stack`
 
-## About
+<img src="./assets/stack.svg" width="100%" alt="An isometric stack exploding into layers: UI, API, services, AI/ML, data, infra." />
 
-Software engineer, working end to end, from low-level performance and Linux servers, through distributed architecture, to user-facing applications.
+### `❯ trace --request`
 
-- **Architecture** - service boundaries, data modeling, and the trade-offs behind them
-- **Performance** - profiling, serving-path optimization, p99 over averages
-- **Reliability** - failure modes, fault isolation, observability, incident response
-- **Cost** - capacity planning and resource utilization as design constraints
-- **AI/ML infrastructure** - inference serving, RAG pipelines, evaluation systems, GPU workloads
+<img src="./assets/architecture.svg" width="100%" alt="One request, end to end: client, edge, gateway, services, then data, events and AI/ML, all reporting to observability." />
 
-I care less about using the newest technology and more about choosing the right abstraction for the problem.
+### `❯ git push origin main`
 
----
+<img src="./assets/pipeline.svg" width="100%" alt="A CI/CD pipeline: commit, build, test, scan, canary, rollout." />
 
-## Stack
+### `❯ ask "why did p99 spike at 3am?"`
 
-<table>
-<tr><td valign="top" width="50%">
+<img src="./assets/rag.svg" width="100%" alt="A RAG pipeline: query, embed, retrieve, rerank, generate, grounded answer." />
 
-**Languages**
+### `❯ kubectl get pods -n sajith`
 
-<img src="https://skillicons.dev/icons?i=ts,js,py,java,cpp,cs,go,rust,php,ruby,solidity,bash&perline=6" alt="Languages" />
+<img src="./assets/pods.svg" width="100%" alt="Every part of my stack, booting up and Running." />
 
-</td><td valign="top" width="50%">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,py,go,rust,java,cpp,cs,js,php,ruby,solidity,bash,react,nextjs,redux,tailwind,threejs,vite,nodejs,fastapi,django,spring,rails,graphql,kafka,rabbitmq,postgres,mongodb,redis,elasticsearch,dynamodb,prisma,aws,gcp,azure,cloudflare,docker,kubernetes,terraform,githubactions,gitlab,jenkins,nginx,linux,grafana,prometheus,sentry,jest,vitest,figma&perline=14&theme=dark" alt="Tech icons" />
+</p>
 
-**Backend &amp; APIs**
+<details>
+<summary><b>📦 open the full inventory</b></summary>
+<br/>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi,spring,rails,graphql,kafka,rabbitmq&perline=6" alt="Backend" />
+| | |
+|---|---|
+| **Languages** | TypeScript · JavaScript · Python · Go · Rust · Java · C++ · C · C#/.NET · PHP · Ruby · Solidity · SQL · Bash |
+| **Frontend** | React · Next.js · Redux · Zustand · React Query · Tailwind · shadcn/ui · SCSS · Vite · Framer Motion · GSAP · Three.js · PWA · WCAG · i18n |
+| **Backend** | Node · Express · FastAPI · Django · Spring Boot · Rails · REST · GraphQL · gRPC · WebSockets · OpenAPI · SOAP · Lambda · Kafka · RabbitMQ · BullMQ · CICS · Web3 |
+| **Data** | Postgres · MySQL · MSSQL · Oracle · MongoDB · Redis · Elasticsearch · DynamoDB · TimescaleDB · VSAM · IMS DB · Prisma · Drizzle |
+| **AI / ML** | OpenAI · Anthropic · Gemini · Ollama · LangChain · LangGraph · MCP · RAG · pgvector · Pinecone · Weaviate · Hugging Face · vLLM · agents · evals · GPU inference |
+| **Cloud** | AWS (EC2, S3, Lambda, RDS, SQS) · GCP (GCE, GCS, Cloud Run) · Cloudflare · Rackspace · Docker · Kubernetes · ArgoCD · Terraform · GitHub Actions · GitLab CI · Jenkins · Nginx · PM2 · IIS |
+| **SRE** | OpenTelemetry · Grafana · Prometheus · Datadog · Dynatrace · Sentry · PagerDuty · SLOs · tracing · incident response |
+| **Security** | OAuth 2.0 · OIDC · SAML · SSO · JWT · RBAC · OWASP · Auth0 · Entra ID · Cognito · Clerk · Authorize.Net |
+| **Craft** | system design · DDD · CQRS · event sourcing · multi-region HA · caching · TDD · Jest · Vitest · Playwright · JCL · mentoring |
 
-</td></tr>
-<tr><td valign="top" width="50%">
+<sub>...and plenty more.</sub>
 
-**Cloud &amp; Platform**
+</details>
 
-<img src="https://skillicons.dev/icons?i=gcp,aws,cloudflare,docker,kubernetes,terraform,githubactions,jenkins,gitlab,nginx,linux,windows&perline=6" alt="Cloud" />
+### `❯ ./incident --simulate`
 
-</td><td valign="top" width="50%">
+<sub>Pick an alert. Here's what I'd do first.</sub>
 
-**Data &amp; Storage**
+<details>
+<summary>🔥 <b>p99 doubled right after a deploy</b></summary>
+<br/>
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,elasticsearch,dynamodb,prisma,sqlite&perline=6" alt="Data" />
+Roll back first, investigate second. Then diff the hot path: a new query, an N+1, a changed cache key, a call that quietly went sync. Traces beat logs here.
 
-</td></tr>
-<tr><td valign="top" width="50%">
+</details>
 
-**Observability**
+<details>
+<summary>🐘 <b>Postgres pinned at 100% CPU</b></summary>
+<br/>
 
-<img src="https://skillicons.dev/icons?i=grafana,prometheus,sentry&perline=6" alt="Observability" />
+`pg_stat_statements`, sorted by total time. It's almost always one query: a missing index, or a plan that flipped after stats changed. `EXPLAIN (ANALYZE, BUFFERS)` and go from there.
 
-</td><td valign="top" width="50%">
+</details>
 
-**Frontend**
+<details>
+<summary>🤖 <b>The RAG bot got worse overnight</b></summary>
+<br/>
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,sass,vite,threejs,html,css,figma&perline=6" alt="Frontend" />
+Models don't "just get worse". Something changed: embeddings, chunking, the index, the prompt, or the upstream model. Run the golden set and check retrieval before blaming the LLM.
 
-</td></tr>
-</table>
+</details>
 
----
+<details>
+<summary>📬 <b>Kafka consumer lag keeps climbing</b></summary>
+<br/>
 
-## Systems Work
+Throughput problem or one hot partition? Check per-partition lag, rebalance storms, and slow calls inside the consumer. More consumers only help up to the partition count. After that, fix the key.
 
-**Architecture**
-`Multi-region & HA design` `Microservices` `Event-driven architecture` `CQRS` `Event sourcing`
-`DDD` `Caching strategies` `Rate limiting` `Capacity planning` `API design` `Real-time systems`
+</details>
 
-**Reliability &amp; SRE**
-`Distributed tracing` `Structured logging` `SLOs` `Alerting pipelines` `Incident response`
-`p99 latency optimization` `Fault isolation` `Datadog` `OpenTelemetry` `Dynatrace` `PagerDuty`
+<details>
+<summary>💸 <b>Cloud bill jumped 40% this month</b></summary>
+<br/>
 
-**Data engineering**
-`Query optimization` `Indexing` `Replication` `Sharding` `Migrations` `Large-scale storage`
+Group by service and tag, find the delta. Usual suspects: egress, an autoscaler that never scales down, logs nobody reads. The cheapest request is the one you cache.
 
-**AI/ML systems**
-`LLM integrations` `RAG pipelines` `Agents` `Embeddings` `Model inference & serving`
-`LangChain` `LangGraph` `MCP` `vLLM` `Hugging Face` `GPU compute` `Evaluation infrastructure`
-`pgvector` `Pinecone` `Weaviate`
+</details>
 
-**Security &amp; identity**
-`OAuth 2.0` `OpenID Connect` `SAML` `JWT` `SSO` `RBAC` `OWASP Top 10`
-`Auth0` `Clerk` `AWS Cognito` `Microsoft Entra ID`
+### `❯ git diff how-i-work.md`
 
----
-
-## Engineering Principles
-
-```text
-Simple                 >  Clever
-Correctness            >  Premature optimization
-Clear interfaces       >  Clever abstractions
-Measurement            >  Guessing
-Automation             >  Repetition
-Reliable systems       >  Impressive demos
-Root cause             >  Temporary fix
+```diff
+- clever
++ simple
+- guessing
++ measuring
+- p50 looks fine
++ what's the p99?
+- quick patch
++ root cause
+- impressive demo
++ boring, reliable prod
 ```
 
----
+### `❯ watch sajith.prod`
 
-## Activity
+<img src="./assets/dashboard.svg" width="100%" alt="A playful monitoring dashboard for me: throughput, p99, error budget, coffee level and an uptime heartbeat." />
+
+### `❯ git log --since=1.year`
+
+<img src="./assets/contrib.svg" width="100%" alt="My contribution graph for the last year, with a glowing worm crawling through it." />
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=Sajith15&theme=github-dark-blue&background=0D1117&border=30363D&ring=818CF8&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=C9D1D9&dates=8B949E&stroke=30363D&border_radius=14" alt="GitHub streak" />
+</p>
 
 <div align="center">
-
-<img src="http://github-readme-streak-stats.herokuapp.com?user=Sajith15&theme=dark&background=000000" height="165" alt="GitHub stats" />
-
-</div>
-
----
-
-<div align="center">
-
-Open to interesting remote engineering work — backend, infrastructure, or ML systems.
-
-<sub>Building systems that scale, survive production, and stay maintainable.</sub>
-
+<br/>
+<sub><code>exit 0</code> · built on coffee and a healthy fear of 3am pages</sub>
 </div>

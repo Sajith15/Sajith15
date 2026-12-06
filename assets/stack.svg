@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="468" viewBox="0 0 1000 468" role="img" aria-label="An isometric stack exploding into layers: UI, API, services, AI/ML, data and infra, with the tech I use at each layer.">
+  <defs><filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><pattern id="iso0" width="16" height="8" patternUnits="userSpaceOnUse" patternTransform="skewX(-63.4)"><path d="M0 8H16" stroke="#fbbf24" stroke-opacity=".18"/></pattern><pattern id="iso1" width="16" height="8" patternUnits="userSpaceOnUse" patternTransform="skewX(-63.4)"><path d="M0 8H16" stroke="#34d399" stroke-opacity=".18"/></pattern><pattern id="iso2" width="16" height="8" patternUnits="userSpaceOnUse" patternTransform="skewX(-63.4)"><path d="M0 8H16" stroke="#e879f9" stroke-opacity=".18"/></pattern><pattern id="iso3" width="16" height="8" patternUnits="userSpaceOnUse" patternTransform="skewX(-63.4)"><path d="M0 8H16" stroke="#818cf8" stroke-opacity=".18"/></pattern><pattern id="iso4" width="16" height="8" patternUnits="userSpaceOnUse" patternTransform="skewX(-63.4)"><path d="M0 8H16" stroke="#60a5fa" stroke-opacity=".18"/></pattern><pattern id="iso5" width="16" height="8" patternUnits="userSpaceOnUse" patternTransform="skewX(-63.4)"><path d="M0 8H16" stroke="#22d3ee" stroke-opacity=".18"/></pattern>
+    <linearGradient id="beam" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset=".5" stop-color="#22d3ee" stop-opacity=".35"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient>
+  </defs>
+  <style>
+    text { font-family: 'JetBrains Mono','Fira Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace; }
+    .ln { font-size: 12.5px; font-weight: 800; letter-spacing: .08em; }
+    .lt { font-size: 12.5px; fill: #c9d1d9; }
+    .blip { animation: blip 3s ease-in-out infinite; }
+    @keyframes blip { 0%,100% { opacity: .25; } 50% { opacity: 1; } }
+    .flow { stroke-dasharray: 4 6; animation: flow 1s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -20; } }
+    @keyframes L0 { 0%,10% { transform: translateY(0); } 38%,72% { transform: translateY(0px); } 94%,100% { transform: translateY(0); } }
+    .L0 { animation: L0 9s cubic-bezier(.6,0,.3,1) infinite; animation-delay: 0.00s; }
+    @keyframes L1 { 0%,10% { transform: translateY(0); } 38%,72% { transform: translateY(-28px); } 94%,100% { transform: translateY(0); } }
+    .L1 { animation: L1 9s cubic-bezier(.6,0,.3,1) infinite; animation-delay: 0.06s; }
+    @keyframes L2 { 0%,10% { transform: translateY(0); } 38%,72% { transform: translateY(-56px); } 94%,100% { transform: translateY(0); } }
+    .L2 { animation: L2 9s cubic-bezier(.6,0,.3,1) infinite; animation-delay: 0.12s; }
+    @keyframes L3 { 0%,10% { transform: translateY(0); } 38%,72% { transform: translateY(-84px); } 94%,100% { transform: translateY(0); } }
+    .L3 { animation: L3 9s cubic-bezier(.6,0,.3,1) infinite; animation-delay: 0.18s; }
+    @keyframes L4 { 0%,10% { transform: translateY(0); } 38%,72% { transform: translateY(-112px); } 94%,100% { transform: translateY(0); } }
+    .L4 { animation: L4 9s cubic-bezier(.6,0,.3,1) infinite; animation-delay: 0.24s; }
+    @keyframes L5 { 0%,10% { transform: translateY(0); } 38%,72% { transform: translateY(-140px); } 94%,100% { transform: translateY(0); } }
+    .L5 { animation: L5 9s cubic-bezier(.6,0,.3,1) infinite; animation-delay: 0.30s; }
+    
+  </style>
+  <rect x="1" y="1" width="998" height="466" rx="14" fill="#0a0e14" stroke="#30363d"/>
+  <text x="24" y="38" font-family="'JetBrains Mono','Fira Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#e6edf3"><tspan fill="#60a5fa" font-weight="700">~</tspan> <tspan fill="#3fb950" font-weight="700">&#10095;</tspan> tree ~/stack --depth=all</text>
+  <text x="24" y="60" font-family="'JetBrains Mono','Fira Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#8b949e">one engineer, every layer</text>
+
+  <g transform="translate(70 0)">
+    <line x1="0" y1="106" x2="0" y2="453" stroke="#fb7185" stroke-opacity=".6" class="flow"/>
+    <text transform="translate(-10 283.5) rotate(-90)" text-anchor="middle" font-size="11" fill="#fb7185" font-family="'JetBrains Mono','Fira Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace">security · observability · CI/CD · everywhere</text>
+  </g>
+  <rect x="299" y="61" width="2" height="390" fill="url(#beam)"/>
+  
+  <g class="L0">
+    <polygon points="170,376 300,441 300,453 170,388" fill="#fbbf24" fill-opacity=".16" stroke="#fbbf24" stroke-opacity=".45"/>
+    <polygon points="300,441 430,376 430,388 300,453" fill="#fbbf24" fill-opacity=".08" stroke="#fbbf24" stroke-opacity=".45"/>
+    <polygon points="170,376 300,311 430,376 300,441" fill="#0d1117" fill-opacity=".92" stroke="#fbbf24" stroke-width="1.4"/>
+    <polygon points="170,376 300,311 430,376 300,441" fill="url(#iso0)" />
+    <circle cx="242" cy="376" r="2.6" fill="#fbbf24" class="blip" style="animation-delay:0.00s"/><circle cx="330" cy="352" r="2.6" fill="#fbbf24" class="blip" style="animation-delay:0.70s"/><circle cx="308" cy="402" r="2.6" fill="#fbbf24" class="blip" style="animation-delay:1.40s"/><circle cx="362" cy="380" r="2.6" fill="#fbbf24" class="blip" style="animation-delay:2.10s"/>
+    <line x1="436" y1="376" x2="476" y2="376" stroke="#fbbf24" stroke-opacity=".5" stroke-dasharray="2 3"/>
+    <circle cx="476" cy="376" r="2.5" fill="#fbbf24"/>
+    <text x="488" y="380.5" class="ln" fill="#fbbf24">INFRA</text>
+    <text x="580" y="380.5" class="lt">Linux · K8s · Terraform · AWS · GCP · Cloudflare</text>
+  </g>
+  <g class="L1">
+    <polygon points="170,354 300,419 300,431 170,366" fill="#34d399" fill-opacity=".16" stroke="#34d399" stroke-opacity=".45"/>
+    <polygon points="300,419 430,354 430,366 300,431" fill="#34d399" fill-opacity=".08" stroke="#34d399" stroke-opacity=".45"/>
+    <polygon points="170,354 300,289 430,354 300,419" fill="#0d1117" fill-opacity=".92" stroke="#34d399" stroke-width="1.4"/>
+    <polygon points="170,354 300,289 430,354 300,419" fill="url(#iso1)" />
+    <circle cx="242" cy="354" r="2.6" fill="#34d399" class="blip" style="animation-delay:0.50s"/><circle cx="330" cy="330" r="2.6" fill="#34d399" class="blip" style="animation-delay:1.20s"/><circle cx="308" cy="380" r="2.6" fill="#34d399" class="blip" style="animation-delay:1.90s"/><circle cx="362" cy="358" r="2.6" fill="#34d399" class="blip" style="animation-delay:2.60s"/>
+    <line x1="436" y1="354" x2="476" y2="354" stroke="#34d399" stroke-opacity=".5" stroke-dasharray="2 3"/>
+    <circle cx="476" cy="354" r="2.5" fill="#34d399"/>
+    <text x="488" y="358.5" class="ln" fill="#34d399">DATA</text>
+    <text x="580" y="358.5" class="lt">Postgres · Redis · Kafka · Elastic · DynamoDB</text>
+  </g>
+  <g class="L2">
+    <polygon points="170,332 300,397 300,409 170,344" fill="#e879f9" fill-opacity=".16" stroke="#e879f9" stroke-opacity=".45"/>
+    <polygon points="300,397 430,332 430,344 300,409" fill="#e879f9" fill-opacity=".08" stroke="#e879f9" stroke-opacity=".45"/>
+    <polygon points="170,332 300,267 430,332 300,397" fill="#0d1117" fill-opacity=".92" stroke="#e879f9" stroke-width="1.4"/>
+    <polygon points="170,332 300,267 430,332 300,397" fill="url(#iso2)" />
+    <circle cx="242" cy="332" r="2.6" fill="#e879f9" class="blip" style="animation-delay:1.00s"/><circle cx="330" cy="308" r="2.6" fill="#e879f9" class="blip" style="animation-delay:1.70s"/><circle cx="308" cy="358" r="2.6" fill="#e879f9" class="blip" style="animation-delay:2.40s"/><circle cx="362" cy="336" r="2.6" fill="#e879f9" class="blip" style="animation-delay:0.10s"/>
+    <line x1="436" y1="332" x2="476" y2="332" stroke="#e879f9" stroke-opacity=".5" stroke-dasharray="2 3"/>
+    <circle cx="476" cy="332" r="2.5" fill="#e879f9"/>
+    <text x="488" y="336.5" class="ln" fill="#e879f9">AI / ML</text>
+    <text x="580" y="336.5" class="lt">RAG · agents · MCP · vLLM · embeddings · evals</text>
+  </g>
+  <g class="L3">
+    <polygon points="170,310 300,375 300,387 170,322" fill="#818cf8" fill-opacity=".16" stroke="#818cf8" stroke-opacity=".45"/>
+    <polygon points="300,375 430,310 430,322 300,387" fill="#818cf8" fill-opacity=".08" stroke="#818cf8" stroke-opacity=".45"/>
+    <polygon points="170,310 300,245 430,310 300,375" fill="#0d1117" fill-opacity=".92" stroke="#818cf8" stroke-width="1.4"/>
+    <polygon points="170,310 300,245 430,310 300,375" fill="url(#iso3)" />
+    <circle cx="242" cy="310" r="2.6" fill="#818cf8" class="blip" style="animation-delay:1.50s"/><circle cx="330" cy="286" r="2.6" fill="#818cf8" class="blip" style="animation-delay:2.20s"/><circle cx="308" cy="336" r="2.6" fill="#818cf8" class="blip" style="animation-delay:2.90s"/><circle cx="362" cy="314" r="2.6" fill="#818cf8" class="blip" style="animation-delay:0.60s"/>
+    <line x1="436" y1="310" x2="476" y2="310" stroke="#818cf8" stroke-opacity=".5" stroke-dasharray="2 3"/>
+    <circle cx="476" cy="310" r="2.5" fill="#818cf8"/>
+    <text x="488" y="314.5" class="ln" fill="#818cf8">SERVICES</text>
+    <text x="580" y="314.5" class="lt">Node · Go · Python · Java · Rust · .NET</text>
+  </g>
+  <g class="L4">
+    <polygon points="170,288 300,353 300,365 170,300" fill="#60a5fa" fill-opacity=".16" stroke="#60a5fa" stroke-opacity=".45"/>
+    <polygon points="300,353 430,288 430,300 300,365" fill="#60a5fa" fill-opacity=".08" stroke="#60a5fa" stroke-opacity=".45"/>
+    <polygon points="170,288 300,223 430,288 300,353" fill="#0d1117" fill-opacity=".92" stroke="#60a5fa" stroke-width="1.4"/>
+    <polygon points="170,288 300,223 430,288 300,353" fill="url(#iso4)" />
+    <circle cx="242" cy="288" r="2.6" fill="#60a5fa" class="blip" style="animation-delay:2.00s"/><circle cx="330" cy="264" r="2.6" fill="#60a5fa" class="blip" style="animation-delay:2.70s"/><circle cx="308" cy="314" r="2.6" fill="#60a5fa" class="blip" style="animation-delay:0.40s"/><circle cx="362" cy="292" r="2.6" fill="#60a5fa" class="blip" style="animation-delay:1.10s"/>
+    <line x1="436" y1="288" x2="476" y2="288" stroke="#60a5fa" stroke-opacity=".5" stroke-dasharray="2 3"/>
+    <circle cx="476" cy="288" r="2.5" fill="#60a5fa"/>
+    <text x="488" y="292.5" class="ln" fill="#60a5fa">API</text>
+    <text x="580" y="292.5" class="lt">REST · GraphQL · gRPC · WebSockets · OpenAPI</text>
+  </g>
+  <g class="L5">
+    <polygon points="170,266 300,331 300,343 170,278" fill="#22d3ee" fill-opacity=".16" stroke="#22d3ee" stroke-opacity=".45"/>
+    <polygon points="300,331 430,266 430,278 300,343" fill="#22d3ee" fill-opacity=".08" stroke="#22d3ee" stroke-opacity=".45"/>
+    <polygon points="170,266 300,201 430,266 300,331" fill="#0d1117" fill-opacity=".92" stroke="#22d3ee" stroke-width="1.4"/>
+    <polygon points="170,266 300,201 430,266 300,331" fill="url(#iso5)" />
+    <circle cx="242" cy="266" r="2.6" fill="#22d3ee" class="blip" style="animation-delay:2.50s"/><circle cx="330" cy="242" r="2.6" fill="#22d3ee" class="blip" style="animation-delay:0.20s"/><circle cx="308" cy="292" r="2.6" fill="#22d3ee" class="blip" style="animation-delay:0.90s"/><circle cx="362" cy="270" r="2.6" fill="#22d3ee" class="blip" style="animation-delay:1.60s"/>
+    <line x1="436" y1="266" x2="476" y2="266" stroke="#22d3ee" stroke-opacity=".5" stroke-dasharray="2 3"/>
+    <circle cx="476" cy="266" r="2.5" fill="#22d3ee"/>
+    <text x="488" y="270.5" class="ln" fill="#22d3ee">UI</text>
+    <text x="580" y="270.5" class="lt">React · Next.js · Three.js · GSAP · Tailwind</text>
+  </g>
+  <circle cx="300" r="3" fill="#22d3ee" filter="url(#glow)"><animate attributeName="cy" values="451;61" dur="2.6s" begin="0.00s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.85;1" dur="2.6s" begin="0.00s" repeatCount="indefinite"/></circle><circle cx="300" r="3" fill="#22d3ee" filter="url(#glow)"><animate attributeName="cy" values="451;61" dur="2.6s" begin="0.65s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.85;1" dur="2.6s" begin="0.65s" repeatCount="indefinite"/></circle><circle cx="300" r="3" fill="#22d3ee" filter="url(#glow)"><animate attributeName="cy" values="451;61" dur="2.6s" begin="1.30s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.85;1" dur="2.6s" begin="1.30s" repeatCount="indefinite"/></circle><circle cx="300" r="3" fill="#22d3ee" filter="url(#glow)"><animate attributeName="cy" values="451;61" dur="2.6s" begin="1.95s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.85;1" dur="2.6s" begin="1.95s" repeatCount="indefinite"/></circle>
+</svg>
